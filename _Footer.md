@@ -1,0 +1,1 @@
+This page layout is taken from https://github.com/dzhw/metadatamanagement/wiki/Search-Use-Cases
