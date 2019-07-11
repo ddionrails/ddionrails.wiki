@@ -5,7 +5,7 @@ A collection of Use Cases for the Search.
 | A user is not logged in and looking for variables with the german search terms `haushalt netto einkommen`. | TODO | [#59](https://github.com/ddionrails/ddionrails/issues/59) | TODO | No | 
 | A user is not logged in and looking for variables with the german search terms `rauchen gegenwärtig` or `rauchen gegenwaertig`. | TODO | [#60](https://github.com/ddionrails/ddionrails/issues/60) | TODO | No |
 | A user is not logged in and looking for concepts with the german search terms `zufriedenheit gesundheit` and with filtering by a the study facet `soep-core`. | TODO | [#61](https://github.com/ddionrails/ddionrails/issues/61) | TODO | No |
-
+| A user is not logged in and on a search results page. She wants to share the results with someone and copies the URL from the address bar in her browser. | The search URL contains the parameters she used in her search. Accessing the shared URL will result in the same search results. | [#693](https://github.com/ddionrails/ddionrails/issues/693) | TODO | No |
 
 
 ---
