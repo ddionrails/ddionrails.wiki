@@ -1,5 +1,7 @@
 ## Generating a Cross-Sectional Dataset
 
+individual, in private households, (balanced,) all respondents, all adults, both genders
+
 * ynetto
 * ypop
 * yp0101
@@ -13,11 +15,13 @@ source: http://companion.soep.de/Working%20with%20SOEP%20Data/Generating%20a%20C
 
 ## Generating a Longitudinal Dataset
 
+individual, in private households, unbalanced, all respondents, all adults, both genders
+
 * wp0101, xp0101, yp0101 (health satisfaction, from $p)
 * wp9301, yp10601 (currently smoking yes/no, from $p)
 * emplst06, emplst07, emplst08 (current employment status, from $pgen)
 * hinc06, hinc07, hinc08 (monthly household net income, from $hgen)
 
-Result: 10,476 observations/rows with 34 variables
+Result:  40,675 observations/rows with 34 variables
 
 source: http://companion.soep.de/Working%20with%20SOEP%20Data/Generating%20a%20Longitudinal%20Dataset.html
