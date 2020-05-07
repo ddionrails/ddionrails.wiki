@@ -22,6 +22,6 @@ individual, in private households, unbalanced, all respondents, all adults, both
 * emplst06, emplst07, emplst08 (current employment status, from $pgen)
 * hinc06, hinc07, hinc08 (monthly household net income, from $hgen)
 
-Result:  40,675 observations/rows with 34 variables
+Result: 24,058 observations/rows with 34 variables
 
 source: http://companion.soep.de/Working%20with%20SOEP%20Data/Generating%20a%20Longitudinal%20Dataset.html
