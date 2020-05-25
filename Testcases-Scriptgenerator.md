@@ -25,3 +25,7 @@ individual, in private households, unbalanced, all respondents, all adults, both
 Result: 24,058 observations/rows with 29 variables
 
 source: http://companion.soep.de/Working%20with%20SOEP%20Data/Generating%20a%20Longitudinal%20Dataset.html
+
+individual, all households, male, balanced, all adults without firsttime
+
+Result: 8,531 observations/rows with 29 variables
