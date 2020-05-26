@@ -32,11 +32,12 @@ Result: 8,531 observations/rows with 29 variables
 
 ## Generating a Longitudinal Dataset for Households
 
-all households
-
 * moveyr11, moveyr10 from $hgen
 
-Result balanced: 12,325 observations/rows with 14 vars
+Result balanced, only private: 12,325 observations/rows with 14 vars
 
-Result unbalanced: 19,750 observations/rows with 14 vars
+Result balanced, all households: 12,390 observations/rows with 14 vars
 
+Result unbalanced, only private: 19,750 observations/rows with 14 vars
+
+Result unbalanced, all households: 19,843 observations/rows with 14 vars
