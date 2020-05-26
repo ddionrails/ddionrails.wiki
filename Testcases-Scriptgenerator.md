@@ -29,3 +29,13 @@ source: http://companion.soep.de/Working%20with%20SOEP%20Data/Generating%20a%20L
 individual, all households, male, balanced, all adults without firsttime
 
 Result: 8,531 observations/rows with 29 variables
+
+## Generating a Longitudinal Dataset for Households
+
+all households
+
+* moveyr11, moveyr10 from $hgen
+
+Result balanced: 12,325 observations/rows with 14 vars
+Result unbalanced: 19,750 observations/rows with 14 vars
+
