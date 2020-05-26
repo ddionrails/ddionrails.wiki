@@ -37,5 +37,6 @@ all households
 * moveyr11, moveyr10 from $hgen
 
 Result balanced: 12,325 observations/rows with 14 vars
+
 Result unbalanced: 19,750 observations/rows with 14 vars
 
